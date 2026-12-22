@@ -5,13 +5,13 @@ In Alma, for a set of users, designates set members as proxy borrowers for a spe
 
 
 pip install requests
-export ALMA_API_KEY=...     # or pass --api-key
 
-# 1. Dry run: shows what would change, writes nothing
-python alma_set_proxies.py --set-id SET_ID --proxy-for USER_ID
 
-# 2. Update one user, then check that record in Alma
-python alma_set_proxies.py --set-id SET_ID --proxy-for USER_ID --apply --limit 1
+### 1. Dry run: shows what would change, writes nothing
+python alma_set_proxies.py --set-id SET_ID --proxy-for USER_ID --api-key myApiKey
 
-# 3. Update the whole set
-python alma_set_proxies.py --set-id SET_ID --proxy-for USER_ID --apply
+### 2. Update one user, then check that record in Alma
+python alma_set_proxies.py --set-id SET_ID --proxy-for USER_ID --apply --limit 1 --api-key myApiKey
+
+### 3. Update the whole set
+python alma_set_proxies.py --set-id SET_ID --proxy-for USER_ID --apply --api-key myApiKey
